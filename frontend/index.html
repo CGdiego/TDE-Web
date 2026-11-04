@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogos Grátis de Navegador</title>
+    <link rel="stylesheet" href="./estilos/index.css">
+</head>
+<body>
+    <div class="agrupador" style="align-items: center">
+        <img class="gif" src="https://i.pinimg.com/originals/d2/85/ba/d285ba2cc51a540ad5d5e06c489ce121.gif">
+        <h1>Jogos Grátis de Navegador</h1>
+        <img class="gif" style="transform: scaleX(-1)" src="https://i.pinimg.com/originals/d2/85/ba/d285ba2cc51a540ad5d5e06c489ce121.gif">
+    </div>
+
+    <div class="agrupador">
+        <div class="container" style="height: 280px">
+            <h2>Cadastro dos Jogos</h2>
+
+            <input id="inptNome" type="text" placeholder="Insira o nome do jogo" required>
+            <input id="inptGenero" type="text" placeholder="Insira o gênero do jogo" required>
+            <input id="inptLink" type="text" placeholder="Insira o link do jogo" required>
+            <input id="inptImg" type="text" placeholder="Insira o link da imagem do jogo" required>
+
+            <button id="btnEnviar">Enviar</button>
+        </div>
+        <div class="container">
+            <h2>Listagem dos Jogos</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Imagem</th>
+                        <th>Nome</th>
+                        <th>Gênero</th>
+                        <th>Link</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody id="tabelaCorpo">
+
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <script src="./codigos/index.js" defer></script>
+</body>
+</html>

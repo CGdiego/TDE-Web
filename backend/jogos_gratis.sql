@@ -1,0 +1,10 @@
+CREATE SCHEMA `jogos_gratis`;
+
+CREATE TABLE jogos (
+	id INT AUTO_INCREMENT PRIMARY KEY,
+	nome VARCHAR(336) NOT NULL,
+    genero VARCHAR (49) NOT NULL,
+    link VARCHAR(2048) NOT NULL,
+    imagem VARCHAR(2048) NOT NULL,
+    ativo BOOL DEFAULT 1
+);
